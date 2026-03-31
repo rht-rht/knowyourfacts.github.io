@@ -31,4 +31,4 @@ We acknowledge requests within 7 business days.
 We process eligible deletion requests within 30 days.
 Contact
 For any privacy or deletion questions, contact:
-support@knowyourfacts.app
+lazyaboutai@gmail.com
